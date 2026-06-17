@@ -1,0 +1,18 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Spark checkpoints
+spark-streaming/checkpoints/
+
+# Build output
+spark-streaming/project/target/
+
+spark-streaming/target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.env
+
