@@ -23,7 +23,7 @@ object PostgresWriter {
             )
             .option("dbtable","purchase_events")
             .option("user","dataeng")
-            .option("password","dataeng")
+            .option("password","*********")
             .option("driver","org.postgresql.Driver")
             .mode("append")
             .save()

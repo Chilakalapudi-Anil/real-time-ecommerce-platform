@@ -17,7 +17,7 @@ object ProductMetricsWriter {
             .option("url","jdbc:postgresql://localhost:5433/ecommerce")
             .option("dbtable","product_metrics")
             .option("user","dataeng")
-            .option("password","dataeng")
+            .option("password","*********")
             .option("driver","org.postgresql.Driver")
             .mode("overwrite")
             .save()

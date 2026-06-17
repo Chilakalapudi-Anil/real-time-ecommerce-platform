@@ -11,6 +11,6 @@ object AppConfig {
 
   val postgresUser = "dataeng"
 
-  val postgresPassword = "dataeng"
+  val postgresPassword = "*********"
 
 }

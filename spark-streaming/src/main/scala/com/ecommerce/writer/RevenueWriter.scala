@@ -20,7 +20,7 @@ object RevenueWriter {
             .option("url","jdbc:postgresql://localhost:5433/ecommerce")
             .option("dbtable","revenue_metrics")
             .option("user","dataeng")
-            .option("password","dataeng")
+            .option("password","*********")
             .option("Driver","org.postgresql.Driver")
             .mode("overwrite")
             .save()
